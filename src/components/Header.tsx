@@ -1,13 +1,19 @@
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 
 export default function Header() {
-  return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-dark">
-      <div className="container-fluid">
-        <Link className="navbar-brand" to="/">
-          Typescript
-        </Link>
+  // Class cho nav link tùy trạng thái active
+  const getNavLinkClass = ({ isActive }: { isActive: boolean }) =>
+    "nav-link" + (isActive ? " active text-warning fw-bold" : " text-white");
 
+  return (
+    <nav className="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+      <div className="container">
+        {/* Logo / Brand */}
+        <NavLink to="/" className="navbar-brand fw-bold text-warning">
+          Typescript
+        </NavLink>
+
+        {/* Toggle button cho mobile */}
         <button
           className="navbar-toggler"
           type="button"
@@ -17,30 +23,31 @@ export default function Header() {
           aria-expanded="false"
           aria-label="Toggle navigation"
         >
-          <span className="navbar-toggler-icon"></span>
+          <span className="navbar-toggler-icon" />
         </button>
 
+        {/* Menu links */}
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav ms-auto">
             <li className="nav-item">
-              <Link className="nav-link active" to="/">
+              <NavLink to="/" end className={getNavLinkClass}>
                 Home
-              </Link>
+              </NavLink>
             </li>
             <li className="nav-item">
-              <Link className="nav-link" to="/admin/list">
+              <NavLink to="/admin/list" className={getNavLinkClass}>
                 Admin
-              </Link>
+              </NavLink>
             </li>
             <li className="nav-item">
-              <Link className="nav-link" to="/services">
+              <NavLink to="/services" className={getNavLinkClass}>
                 Services
-              </Link>
+              </NavLink>
             </li>
             <li className="nav-item">
-              <Link className="nav-link" to="/contact">
+              <NavLink to="/contact" className={getNavLinkClass}>
                 Contact
-              </Link>
+              </NavLink>
             </li>
           </ul>
         </div>
