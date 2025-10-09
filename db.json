@@ -1,0 +1,40 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "iPhone 16",
+            "image": "https://example.com/images/iphone16.jpg",
+            "price": 2000
+        },
+        {
+            "id": 2,
+            "name": "Samsung Galaxy S24",
+            "image": "https://example.com/images/galaxy-s24.jpg",
+            "price": 1800
+        },
+        {
+            "id": 3,
+            "name": "MacBook Pro M3",
+            "image": "https://example.com/images/macbook-m3.jpg",
+            "price": 3200
+        },
+        {
+            "id": 4,
+            "name": "iPad Pro 2024",
+            "image": "https://example.com/images/ipad-pro-2024.jpg",
+            "price": 1400
+        },
+        {
+            "id": 5,
+            "name": "Apple Watch Series 10",
+            "image": "https://example.com/images/apple-watch-10.jpg",
+            "price": 800
+        },
+        {
+            "id": 6,
+            "name": "AirPods Max 2",
+            "image": "https://example.com/images/airpods-max-2.jpg",
+            "price": 600
+        }
+    ]
+}
